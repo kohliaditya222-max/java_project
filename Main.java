@@ -180,7 +180,7 @@ class Discount{
     }
 
     double apply(double amount, double rate, double couponRate){
-        double afterCustomerDiscount = amount - apply(amount, couponRate);
+        double afterCustomerDiscount = amount - apply(amount, rate);
         return afterCustomerDiscount * couponRate;
     }
 }
